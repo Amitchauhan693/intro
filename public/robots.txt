@@ -1,3 +1,22 @@
-# https://www.robotstxt.org/robotstxt.html
+# ROUTEX – Smart Fleet Management
+# Public marketing and tracking pages are indexable.
+# Private application areas are excluded and also carry noindex meta tags.
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /dashboard
+Disallow: /live-tracking
+Disallow: /driver-location
+Disallow: /trucks
+Disallow: /trucks/
+Disallow: /drivers
+Disallow: /shipments
+Disallow: /shipments/
+Disallow: /reports
+Disallow: /settings
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+
+# After deploying with your production domain, uncomment and set the real URL:
+# Sitemap: https://YOUR-PRODUCTION-DOMAIN/sitemap.xml

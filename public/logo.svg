@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" role="img" aria-label="ROUTEX — Smart Routes. Smarter Logistics.">
+  <defs>
+    <linearGradient id="pin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0071e3"/>
+      <stop offset="55%" stop-color="#00a8e8"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 6C34.4 6 24 16.2 24 29.1 24 46.9 48 72 48 72s24-25.1 24-42.9C72 16.2 61.6 6 48 6Z" fill="url(#pin)"/>
+  <circle cx="48" cy="29.5" r="12.6" fill="#ffffff"/>
+  <path d="M48 20.5 56.2 35.4 48 31.4 39.8 35.4Z" fill="#0071e3"/>
+  <circle cx="48" cy="29.8" r="2.5" fill="#00b7eb"/>
+  <text x="88" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="5" fill="#071a38">ROUTE<tspan fill="#00a8e8">X</tspan></text>
+  <text x="90" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.2" fill="#4f83ad">SMART ROUTES. SMARTER LOGISTICS.</text>
+</svg>
